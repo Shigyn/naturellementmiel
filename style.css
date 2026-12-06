@@ -53,6 +53,18 @@ button { font: inherit; cursor: pointer; }
 
 /* --- hero --- */
 .hero { background: var(--nuit); color: var(--cire); display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 6vw, 6rem) clamp(2rem, 4vw, 3rem); }
+.hero { position: relative; overflow: hidden; }
+.hero-texte, .hero-photo { position: relative; z-index: 1; }
+.hero-texte { padding-left: calc(150px - clamp(1.25rem, 6vw, 6rem)); }
+.hero-ruche { position: absolute; left: 0; top: 50%; transform: translateY(-46%); height: 360px; width: auto; z-index: 0; pointer-events: none; }
+.hero-ruche .alveoles { fill: none; stroke: var(--or); stroke-opacity: .2; stroke-width: 1.4; }
+.hero-ruche .miel { fill: url(#miel-dore); stroke: var(--nuit); stroke-width: 3; opacity: .92; }
+.hero-ruche .reflets { fill: none; stroke: #fff7dc; stroke-opacity: .55; stroke-width: 2.2; stroke-linecap: round; }
+.hero-ruche .goutte { fill: #d9ad4f; }
+.hero-ruche .vol { fill: none; stroke: var(--or-clair); stroke-opacity: .55; stroke-width: 1.6; stroke-dasharray: 2 7; stroke-linecap: round; }
+.hero-ruche .aile { fill: #fff7dc; fill-opacity: .55; stroke: var(--or-clair); stroke-width: 1; }
+.hero-ruche .abeille { animation: vole 4s ease-in-out infinite; transform-box: fill-box; }
+@keyframes vole { 50% { translate: 0 -6px; } }
 .hero .sur { color: var(--or); }
 .hero h1 { font-size: clamp(2.4rem, 5.2vw, 4.4rem); margin-top: 1rem; }
 .hero h1 em { display: block; font-style: normal; color: var(--or-clair); }
@@ -186,6 +198,8 @@ button { font: inherit; cursor: pointer; }
   .btn-panier { margin-left: auto; }
   .hero { grid-template-columns: 1fr; padding-top: 2.4rem; }
   .hero-photo { max-width: 440px; }
+  .hero-texte { padding-left: 0; }
+  .hero-ruche { left: auto; right: -30px; top: 0; transform: scaleX(-1); height: 300px; opacity: .42; }
   .entreprise, .apiculteur { grid-template-columns: 1fr; }
   .entreprise img { max-height: 380px; }
   .photos-api { order: 2; }

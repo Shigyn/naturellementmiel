@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#15120e">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Pinyon+Script&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Store","name":"Naturellement miel","description":"Miel d'été, produits de la ruche et confiseries au miel","image":"https://shigyn.github.io/naturellementmiel/photos/couverture-1400.webp","telephone":"+32496484430","address":{"@type":"PostalAddress","streetAddress":"106 rue de Claminforge","addressLocality":"Le Roux","postalCode":"5070","addressCountry":"BE"},"sameAs":["https://www.facebook.com/people/Naturellement-miel/61581718657862/"]}
 </script>
@@ -38,6 +38,26 @@
 
 <main id="haut">
   <section class="hero">
+    <svg class="hero-ruche" viewBox="-20 0 340 440" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="miel-dore" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f0d68a"/><stop offset=".45" stop-color="#d9ad4f"/><stop offset="1" stop-color="#9a7526"/>
+        </linearGradient>
+      </defs>
+      <path class="alveoles" d="M39.4 125.0L39.4 159.0L10.0 176.0L-19.4 159.0L-19.4 125.0L10.0 108.0ZM98.3 125.0L98.3 159.0L68.9 176.0L39.4 159.0L39.4 125.0L68.9 108.0ZM186.7 176.0L186.7 210.0L157.2 227.0L127.8 210.0L127.8 176.0L157.2 159.0ZM157.2 227.0L157.2 261.0L127.8 278.0L98.3 261.0L98.3 227.0L127.8 210.0ZM216.1 227.0L216.1 261.0L186.7 278.0L157.2 261.0L157.2 227.0L186.7 210.0ZM186.7 278.0L186.7 312.0L157.2 329.0L127.8 312.0L127.8 278.0L157.2 261.0ZM98.3 329.0L98.3 363.0L68.9 380.0L39.4 363.0L39.4 329.0L68.9 312.0ZM68.9 380.0L68.9 414.0L39.4 431.0L10.0 414.0L10.0 380.0L39.4 363.0ZM127.8 74.0L127.8 108.0L98.3 125.0L68.9 108.0L68.9 74.0L98.3 57.0ZM68.9 74.0L68.9 108.0L39.4 125.0L10.0 108.0L10.0 74.0L39.4 57.0ZM245.6 278.0L245.6 312.0L216.1 329.0L186.7 312.0L186.7 278.0L216.1 261.0ZM157.2 329.0L157.2 363.0L127.8 380.0L98.3 363.0L98.3 329.0L127.8 312.0ZM304.4 278.0L304.4 312.0L275.0 329.0L245.6 312.0L245.6 278.0L275.0 261.0ZM39.4 23.0L39.4 57.0L10.0 74.0L-19.4 57.0L-19.4 23.0L10.0 6.0ZM157.2 125.0L157.2 159.0L127.8 176.0L98.3 159.0L98.3 125.0L127.8 108.0Z"/>
+      <path class="miel" d="M68.9 176.0L68.9 210.0L39.4 227.0L10.0 210.0L10.0 176.0L39.4 159.0ZM127.8 176.0L127.8 210.0L98.3 227.0L68.9 210.0L68.9 176.0L98.3 159.0ZM39.4 227.0L39.4 261.0L10.0 278.0L-19.4 261.0L-19.4 227.0L10.0 210.0ZM98.3 227.0L98.3 261.0L68.9 278.0L39.4 261.0L39.4 227.0L68.9 210.0ZM68.9 278.0L68.9 312.0L39.4 329.0L10.0 312.0L10.0 278.0L39.4 261.0ZM127.8 278.0L127.8 312.0L98.3 329.0L68.9 312.0L68.9 278.0L98.3 261.0ZM39.4 329.0L39.4 363.0L10.0 380.0L-19.4 363.0L-19.4 329.0L10.0 312.0Z"/>
+      <path class="reflets" d="M20 186q10-8 22-6M79 186q10-8 22-6M-9 237q10-8 22-6M50 237q10-8 22-6M20 288q10-8 22-6M79 288q10-8 22-6M-9 339q10-8 22-6"/>
+      <path class="goutte" d="M98.3 312v18c0 10-6 14-6 22a6 6 0 0 0 12 0c0-8-6-12-6-22"/>
+      <path class="vol" d="M60 150c-30-30 0-70 40-88"/>
+      <g class="abeille" transform="translate(118 52) rotate(-18)">
+        <ellipse class="aile" cx="-3" cy="-11" rx="8" ry="11" transform="rotate(-25)"/>
+        <ellipse class="aile" cx="6" cy="-10" rx="7" ry="10" transform="rotate(20)"/>
+        <ellipse cx="0" cy="0" rx="14" ry="9" fill="url(#miel-dore)"/>
+        <path d="M-4-8.5v17M3-8.8v17.6" stroke="#15120e" stroke-width="3"/>
+        <circle cx="15" cy="-1" r="5.5" fill="#15120e"/>
+        <path d="M-14 0h-5" stroke="#c9a24a" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </svg>
     <div class="hero-texte">
       <p class="sur">Apiculteur à Le Roux · Fosses-la-Ville</p>
       <h1>Le trésor de la ruche, <em>de nos ruches à votre table.</em></h1>
